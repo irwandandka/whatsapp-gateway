@@ -1,0 +1,6 @@
+auth_info_baileys/
+npm-debug.log
+logs/
+node_modules/
+.DS_Store
+Thumbs.db
